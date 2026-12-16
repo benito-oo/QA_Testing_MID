@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC05 Mengurutkan Log Activity dari Terbaru ke Terlama</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>c796a60f-9df0-4415-ace1-54dec45d36b6</testCaseGuid>
-</TestCaseEntity>

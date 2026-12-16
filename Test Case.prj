@@ -6,7 +6,7 @@
    <UUID>b4c3339a-0e8e-45af-b379-e03d2684039d</UUID>
    <createdEdition>ENTERPRISE</createdEdition>
    <createdVersion>11.5.0</createdVersion>
-   <freeLicense>false</freeLicense>
+   <freeLicense>true</freeLicense>
    <migratedVersion>5.9.0</migratedVersion>
    <modifiedEdition>ENTERPRISE</modifiedEdition>
    <modifiedVersion>11.5.0</modifiedVersion>

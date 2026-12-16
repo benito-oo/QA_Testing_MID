@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC02 Menampilkan Status Pengguna Online</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>e27044f3-74ed-4eab-8115-c7a6cfd64e8b</testCaseGuid>
-</TestCaseEntity>
